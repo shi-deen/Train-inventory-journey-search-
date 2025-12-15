@@ -1,4 +1,4 @@
-# Eurostar UAT Journey Search Prototype
+# Journey Search Prototype
 
 This is a minimal Python prototype designed to demonstrate a two-step process for querying the Eurostar UAT REST API: 
 (1) obtaining a Bearer Access Token via Basic Authentication, and 
